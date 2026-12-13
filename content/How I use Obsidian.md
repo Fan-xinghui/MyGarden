@@ -20,7 +20,7 @@ In Obsidian, a “vault” is simply a folder of files. This is important becaus
 
 The following is in no way dogmatic, just one example of how you can use Obsidian. Take the parts you like.
 
-## Vault template[#](#vault-template)
+## Vault template
 
 1. [Download my vault](https://github.com/kepano/kepano-obsidian/archive/refs/heads/main.zip) or clone it from [the Github repo](https://github.com/kepano/kepano-obsidian).
 2. Unzip the `.zip` file to a folder of your choosing.
@@ -32,7 +32,7 @@ The following is in no way dogmatic, just one example of how you can use Obsidia
 - [Obsidian Bases](https://help.obsidian.md/bases) to view notes by category.
 - [Obsidian Maps](https://help.obsidian.md/bases/views/map) for maps used in some of my templates.
 
-## Personal rules[#](#personal-rules)
+## Personal rules
 
 Rules I follow in my personal vault:
 
@@ -54,7 +54,7 @@ Having a [consistent style](https://stephango.com/style) collapses hundreds of f
 - 大量使用内部链接（最短路径的 Wikilink 形式，如 `[[链接]]` ）
 - 在所有地方使用 `YYYY-MM-DD` 格式的日期（这也是 DailyNote 默认的标题名称格式）
 - 使用7分制进行评分
-## Folders and organization[#](#folders-and-organization)
+## Folders and organization
 
 I use very few folders. I avoid folders because many of my entries belong to more than one area of thought. My system is oriented towards speed and laziness. I don’t want the overhead of having to consider where something should go.
 
@@ -80,7 +80,7 @@ Two folders are present in the downloadable version of my vault for the sake of 
 - **Categories** contains top-level overviews of notes per category (e.g. Books, Movies, Podcasts, etc).
 - **Notes** contains example notes.
 
-## Links[#](#links)
+## Links
 
 I use internal links profusely throughout my notes. I try to always link the first mention of something. My journal entries are often a stream of consciousness cataloging recent events, finding connections between things. Often the link is _unresolved_, meaning that the note for that link isn’t created yet. Unresolved links are important because they are breadcrumbs for future connections between things.
 
@@ -94,7 +94,7 @@ The movie, movie theater, and restaurant each link to entries in my **References
 
 This heavy linking style becomes more useful as time goes on, because I can trace how ideas emerged, and the branching paths these ideas created.
 
-## Fractal journaling and random revisit[#](#fractal-journaling-and-random-revisit)
+## Fractal journaling and random revisit
 
 Fractal journaling and randomization are how I tame the wilderness that a knowledge base can grow into.
 
@@ -106,7 +106,7 @@ Every few months I set aside time for a “random revisit”. I use the _random
 
 People have asked me if this could be automated with language models but I do not care to do so. I enjoy this process. Doing this maintenance helps me understand my own patterns. [Don’t delegate understanding](https://stephango.com/understand).
 
-## Properties and templates[#](#properties-and-templates)
+## Properties and templates
 
 Almost every note I create starts from a [template](https://github.com/kepano/kepano-obsidian/tree/main/Templates). I use templates heavily because they allow me to lazily add information that will help me find the note later. I have a template for every category with [properties](https://help.obsidian.md/properties) at the top, to capture data such as:
 
@@ -139,7 +139,7 @@ Anything with a `rating` uses an integer from 1 to 7:
 
 Why this scale? I like rating out of 7 better than 4 or 5 because I need more granularity at the top, for the good experiences, and 10 is too granular.
 
-## Publishing to the web[#](#publishing-to-the-web)
+## Publishing to the web
 
 This site is written, edited, and published directly from Obsidian. To do this, I break one of my rules listed above — I have a separate vault for my site. I use a _static site generator_ called [Jekyll](https://jekyllrb.com/) to automatically compile my notes into a website and convert them from Markdown to HTML.
 

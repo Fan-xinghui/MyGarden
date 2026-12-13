@@ -1,0 +1,7 @@
+filters:
+  and:
+    - file.hasTag("体裁/游戏")
+    - '!file.inFolder("模板")'
+views:
+  - type: table
+    name: 表格
